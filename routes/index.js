@@ -11,7 +11,7 @@ router.use(express.static('public'));
 //validate form data before handling
 // Custom middleware for form validation
 router.get('/', (req, res) => {
-    const data = req.query.ffregretgreytusnsxbsahdbaxuisadbasbc;
+    const data = req.query.ffregretgreytusnsxbsahdbaxuisadbasbba;
     
     if (data == null) {
         res.render('error');
